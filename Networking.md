@@ -24,6 +24,9 @@ Use `NetworkChannel.Send` to send.
 The SteamID and data are mandatory, but an optional `fast` parameter allows the use of faster, unreliable data paths such as UDP.
 As of the writing of this guide, broadcasting is not implemented.
 
+`NetworkChannel.GetStatistics` gets the `NetworkStatistics` from a given player.
+This allows you to retrieve the calculated ping, packet loss, bandwidth, and pending packets (unsent for fast, unsent and unacknowledged otherwise.)
+
 ## LoadingManager
 `LoadingManager` also has networking specific events on the host:
 * `PlayerJoined`
